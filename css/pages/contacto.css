@@ -1,0 +1,43 @@
+.contacto-contenedor {
+  display: flex;
+  align-items: center;      
+  justify-content: center;
+  gap: 40px;               
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.formulario-contacto {display: flex;
+  flex-direction: column;   
+  gap: 10px;                
+  flex: 1; }
+  
+
+  formulario-contacto input,
+.formulario-contacto textarea {
+  width: 100%;
+  padding: 100px;
+  box-sizing: border-box;
+}
+
+.contacto-imagen img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .contacto-contenedor {
+    flex-direction: column;
+  }
+}
+
+    header {
+    background-color: pink
+}
+body{
+   background-color: rgba(219, 167, 175, 0.685); 
+          
+}

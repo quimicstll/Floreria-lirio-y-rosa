@@ -1,11 +1,15 @@
 body{
-    background-color: hotpink;
-
+   background-color: rgba(219, 167, 175, 0.685); 
+          
 }
+
 #container{
-width:70 ;
+
 }
 
 .article{
 
+}
+header {
+    background-color: pink
 }

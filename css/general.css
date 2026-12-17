@@ -1,0 +1,29 @@
+colores
+:root {
+    --color-primary: #debbc9;
+    --color-rosapastel: #f1dbdc;
+    --color-rosa: #d7bccd;
+    --color-dark: #9d706e;
+    --color-white: #ffffff;
+
+--max-width: 1100px;
+
+}
+
+
+
+    
+
+
+
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
